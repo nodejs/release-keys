@@ -8,6 +8,8 @@ Primary GPG keys for Node.js Releasers (some Releasers sign with subkeys):
   [`5BE8A3F6C8A5C01D106C0AD820B1A390B168D356`](./keys/5BE8A3F6C8A5C01D106C0AD820B1A390B168D356.asc)
 * **Juan José Arboleda** <<soyjuanarbol@gmail.com>>
   [`DD792F5973C6DE52C432CBDAC77ABFA00DDBF2B7`](./keys/DD792F5973C6DE52C432CBDAC77ABFA00DDBF2B7.asc)
+* **Marco Ippolito** <<marcoippolito54@gmail.com>>
+  [`F97B429D4DB00B9643F6A4C645D265CD0412B8B5`](./keys/F97B429D4DB00B9643F6A4C645D265CD0412B8B5.asc)
 * **Rafael Gonzaga** <<rafael.nunu@hotmail.com>>
   [`890C08DB8579162FEE0DF9DB8BEAB4DFCF555EF4`](./keys/890C08DB8579162FEE0DF9DB8BEAB4DFCF555EF4.asc)
 * **Richard Lau** <<richard.lau@ibm.com>>
